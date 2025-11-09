@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Trò Chơi Từ Vựng</title>
+  <style>
+    body {
+      background-color: #222;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 30px;
+    }
+
+    h1 {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    #question {
+      margin: 40px 0;
+    }
+
+    #hira {
+      font-size: 60px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    #kanjiHan {
+      font-size: 26px;
+      color: gold;
+    }
+
+    .options {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      max-width: 500px;
+      margin: 30px auto;
+    }
+
+    .option {
+  background-color: #333;
+  border: 2px solid #555;
+  border-radius: 10px;
+  padding: 15px;
+  font-size: 20px;
+  color: #fff;          /* chữ trắng */
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+    .option:hover {
+      background-color: #444;
+      transform: scale(1.05);
+    }
+
+    .correct {
+      background-color: #2ecc71 !important;
+      color: #fff;
+    }
+
+    .wrong {
+      background-color: #e74c3c !important;
+      color: #fff;
+    }
+
+    #nextBtn {
+      margin-top: 25px;
+      padding: 12px 25px;
+      font-size: 18px;
+      background-color: #555;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    #nextBtn:hover {
+      background-color: #666;
+    }
+  </style>
+</head>
+<body>
+  <h1>Trò Chơi Từ Vựng</h1>
+  
+  <div id="question">
+    <div id="hira">Hiragana</div>
+    <div id="kanjiHan">[Kanji - Hán]</div>
+  </div>
+
+  <div class="options" id="options"></div>
+
+  <button id="nextBtn">Câu tiếp theo</button>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
